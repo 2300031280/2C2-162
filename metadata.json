@@ -1,0 +1,6 @@
+{
+  "name": "NoteOps — Reproducible Pipeline Studio",
+  "description": "Convert Jupyter notebooks into parameterised, scheduled pipelines with frozen environments, OpenLineage provenance, historical reproduction, and fault-injection verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
